@@ -1,0 +1,5 @@
+numpy==2.3.4
+pandas==2.3.3
+tqdm==4.67.1
+markdown==3.9
+weasyprint==66.0

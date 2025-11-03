@@ -1,0 +1,203 @@
+# Plano de Treino - Caso 153
+
+**Teste 12 min:** 3:30  
+**Meta:** 21 km  
+**Treinos/semana:** 3  
+**Gerado em:** 03/11/2025 11:24  
+
+---
+
+## Semana 1 (restam 16 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 6× 1.0km `3:28-3:40`, pausa 2min |
+| **Fartlek** | 3× (2s `3:46-4:00` / 4s `4:49-4:49`) |
+| **Longo** | 15.0 km `3:59-4:13` |
+
+---
+
+## Semana 2 (restam 15 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 6× 1.0km `3:28-3:40`, pausa 2min |
+| **Limiar** | 6.0 km `3:46-4:00` |
+| **Longo** | 15.0 km `3:59-4:13` |
+
+---
+
+## Semana 3 (restam 14 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 3× 2.0km `3:28-3:40`, pausa 3min |
+| **Fartlek** | 3× (3s `3:46-4:00` / 3s `4:49-4:49`) |
+| **Longo** | 15.0 km `3:59-4:13` |
+
+---
+
+## Semana 4 (restam 13 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 3× 2.0km `3:28-3:40`, pausa 3min |
+| **Limiar** | 6.0 km `3:46-4:00` |
+| **Longo** | 15.0 km `3:59-4:13` |
+
+---
+
+## Semana 5 (restam 12 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 5× 1.5km `3:28-3:40`, pausa 2min |
+| **Fartlek** | 3× (4s `3:46-4:00` / 3s `4:49-4:49`) |
+| **Longo** | 15.0 km `3:59-4:13` |
+
+---
+
+## Semana 6 (restam 11 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 5× 1.5km `3:33-3:45`, pausa 2min |
+| **Limiar** | 6.0 km `3:41-3:55` |
+| **Longo** | 15.0 km `3:54-4:08` |
+
+---
+
+## Semana 7 (restam 10 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 3× 2.0km `3:33-3:45`, pausa 3min |
+| **Fartlek** | 4× (3s `3:46-4:00` / 3s `4:49-4:49`) |
+| **Longo** | 16.0 km `3:49-4:03` |
+
+---
+
+## Semana 8 (restam 9 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 3× 2.0km `3:38-3:50`, pausa 3min |
+| **Limiar** | 7.0 km `3:36-3:50` |
+| **Longo** | 16.0 km `3:49-4:03` |
+
+---
+
+## Semana 9 (restam 8 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 2× 3.0km `3:58-4:08`, pausa 3min |
+| **Fartlek** | 4× (4s `3:46-4:00` / 2s `4:49-4:49`) |
+| **Longo** | 16.0 km `3:54-4:08` |
+
+---
+
+## Semana 10 (restam 7 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 2× 3.0km `3:53-4:03`, pausa 3min |
+| **Limiar** | 7.0 km `3:31-3:45` |
+| **Longo** | 18.0 km `3:44-3:58` |
+
+---
+
+## Semana 11 (restam 6 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 2× 3.0km `3:53-4:03`, pausa 3min |
+| **Fartlek** | 3× (4s `3:46-4:00` / 3s `4:49-4:49`) |
+| **Longo** | 20.0 km `3:44-3:58` |
+
+---
+
+## Semana 12 (restam 5 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 2× 3.0km `3:58-4:08`, pausa 3min |
+| **Limiar** | 7.0 km `3:31-3:45` |
+| **Longo** | 21.0 km `3:44-3:58` |
+
+---
+
+## Semana 13 (restam 4 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 2× 4.0km `3:58-4:08`, pausa 5min |
+| **Fartlek** | 4× (4s `3:46-4:00` / 2s `4:49-4:49`) |
+| **Longo** | 18.0 km `3:44-3:58` |
+
+---
+
+## Semana 14 (restam 3 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Intervalado** | 2× 4.0km `3:53-4:03`, pausa 5min |
+| **Limiar** | 7.0 km `3:31-3:45` |
+| **Longo** | 18.0 km `3:44-3:58` |
+
+---
+
+## Semana 15 (restam 2 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Rodagem Leve** | 9.0 km `4:18-4:34` |
+| **Corrida Moderada** | 10.0 km `3:44-3:58` |
+| **Rodagem Leve** | 9.0 km `4:18-4:34` |
+| **Longo** | 18.0 km `3:44-3:58` |
+
+---
+
+## Semana 16 (restam 1 semanas)
+
+- **Nível:** 4 | **VDOT:** 56.0 | **Prova:** 21 km
+
+| Tipo | Detalhes |
+|------|----------|
+| **Rodagem Leve** | 9.0 km `4:18-4:34` |
+| **Corrida Moderada** | 10.0 km `3:44-3:58` |
+| **Rodagem Leve** | 9.0 km `4:18-4:34` |
+| **Dia da Prova!** | **21 km** |
+
+---
+
